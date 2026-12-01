@@ -24,29 +24,6 @@ const box22 = document.getElementById("doorBox22");
 const box23 = document.getElementById("doorBox23");
 const box24 = document.getElementById("doorBox24");
 
-const ans2 = document.getElementById("ans2");
-const ans3 = document.getElementById("ans3");
-const ans4 = document.getElementById("ans4");
-const ans5 = document.getElementById("ans5");
-const ans6 = document.getElementById("ans6");
-const ans7 = document.getElementById("ans7");
-const ans8 = document.getElementById("ans8");
-const ans9 = document.getElementById("ans9");
-const ans10 = document.getElementById("ans10");
-const ans11 = document.getElementById("ans11");
-const ans12 = document.getElementById("ans12");
-const ans13 = document.getElementById("ans13");
-const ans14 = document.getElementById("ans14");
-const ans15 = document.getElementById("ans15");
-const ans16 = document.getElementById("ans16");
-const ans17 = document.getElementById("ans17");
-const ans18 = document.getElementById("ans18");
-const ans19 = document.getElementById("ans19");
-const ans20 = document.getElementById("ans20");
-const ans21 = document.getElementById("ans21");
-const ans22 = document.getElementById("ans22");
-const ans23 = document.getElementById("ans23");
-const ans24 = document.getElementById("ans24");
 let dayone = localStorage.getItem('dayone')
 let daytwo = localStorage.getItem('daytwo')
 let daythree = localStorage.getItem('daythree')
@@ -82,23 +59,506 @@ const DAY1_PUZZLE = [
     [3, 0, 0, 6, 0, 0],
     [0, 4, 0, 0, 1, 2]
 ];
+const DAY2_PUZZLE = [
+    [0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 3, 1, 4],
+    [1, 0, 0, 5, 0, 0],
+    [0, 0, 4, 0, 0, 2],
+    [4, 5, 6, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0]
+];
+const DAY3_PUZZLE = [
+    [0, 0, 0, 0, 0, 3],
+    [0, 2, 0, 0, 0, 6],
+    [0, 0, 0, 0, 3, 0],
+    [0, 1, 4, 0, 0, 0],
+    [0, 3, 0, 0, 0, 5],
+    [0, 0, 0, 0, 4, 0]
+];
+const DAY4_PUZZLE = [
+    [0, 0, 0, 2, 0, 5],
+    [0, 0, 2, 6, 4, 0],
+    [0, 3, 0, 0, 0, 2],
+    [6, 0, 0, 0, 5, 0],
+    [0, 4, 1, 5, 0, 0],
+    [2, 0, 6, 0, 1, 2]
+];
+const DAY5_PUZZLE = [
+    [0, 0, 4, 0, 0, 0],
+    [0, 0, 0, 2, 3, 0],
+    [3, 0, 0, 0, 6, 0],
+    [0, 6, 0, 0, 0, 2],
+    [0, 2, 1, 0, 0, 0],
+    [0, 0, 0, 5, 0, 0]
+];
+const DAY6_PUZZLE = [
+    [3, 1, 0, 4, 6, 0],
+    [0, 0, 0, 1, 0, 0],
+    [0, 0, 1, 0, 0, 6],
+    [2, 0, 0, 5, 0, 0],
+    [0, 0, 3, 0, 0, 0],
+    [0, 4, 2, 0, 1, 3]
+];
+const DAY7_PUZZLE = [
+    [0, 1, 0, 0, 4, 3],
+    [0, 6, 0, 0, 0, 0],
+    [0, 4, 3, 2, 0, 0],
+    [0, 0, 6, 4, 3, 0],
+    [0, 0, 0, 0, 5, 0],
+    [6, 3, 0, 0, 2, 0]
+];
+const DAY8_PUZZLE = [
+    [0, 0, 0, 2, 0, 5],
+    [0, 0, 2, 6, 4, 0],
+    [0, 3, 0, 0, 0, 2],
+    [6, 0, 0, 0, 5, 0],
+    [0, 4, 1, 5, 0, 0],
+    [2, 0, 6, 0, 0, 0]
+];
+const DAY9_PUZZLE = [
+    [0, 0, 0, 0, 0, 3],
+    [0, 2, 0, 0, 0, 6],
+    [0, 0, 0, 0, 3, 0],
+    [0, 1, 4, 0, 0, 0],
+    [0, 3, 0, 0, 0, 5],
+    [5, 0, 0, 0, 4, 0]
+];
+const DAY10_PUZZLE = [
+    [5, 6, 0, 0, 3, 2],
+    [0, 2, 3, 4, 0, 5],
+    [0, 5, 0, 3, 1, 0],
+    [3, 0, 0, 0, 5, 4],
+    [2, 0, 0, 0, 0, 1],
+    [6, 0, 0, 0, 0, 0]
+];
+const DAY11_PUZZLE = [
+    [1, 6, 5, 0, 0, 0],
+    [0, 4, 0, 0, 0, 0],
+    [4, 0, 0, 0, 3, 0],
+    [0, 2, 0, 0, 0, 5],
+    [0, 0, 0, 0, 6, 0],
+    [0, 0, 0, 2, 4, 1]
+];
+const DAY12_PUZZLE = [
+    [0, 0, 4, 0, 0, 0],
+    [0, 0, 0, 2, 3, 0],
+    [3, 0, 0, 0, 6, 0],
+    [0, 6, 0, 0, 0, 2],
+    [0, 2, 1, 0, 0, 0],
+    [0, 0, 0, 5, 0, 0]
+];
+const DAY13_PUZZLE = [
+    [0, 0, 0, 4, 3, 0],
+    [4, 3, 0, 0, 0, 5],
+    [0, 0, 5, 3, 0, 2],
+    [0, 0, 6, 0, 0, 0],
+    [2, 6, 0, 0, 0, 3],
+    [0, 1, 0, 0, 4, 0]
+];
+const DAY14_PUZZLE = [
+    [1, 0, 0, 0, 5, 0],
+    [0, 5, 6, 0, 0, 3],
+    [2, 0, 0, 5, 0, 0],
+    [0, 0, 4, 0, 3, 1],
+    [3, 0, 0, 6, 0, 0],
+    [0, 4, 0, 0, 1, 2]
+];
+const DAY15_PUZZLE = [
+    [1, 4, 0, 0, 6, 0],
+    [2, 6, 0, 4, 0, 0],
+    [0, 0, 0, 5, 4, 6],
+    [4, 0, 6, 3, 1, 0],
+    [0, 2, 4, 0, 0, 3],
+    [5, 0, 1, 0, 2, 3]
+];
+const DAY16_PUZZLE = [
+    [0, 0, 3, 0, 5, 0],
+    [2, 4, 5, 0, 3, 0],
+    [0, 0, 0, 0, 6, 2],
+    [1, 2, 0, 0, 0, 0],
+    [0, 5, 0, 3, 1, 6],
+    [0, 6, 0, 4, 0, 0]
+];
+const DAY17_PUZZLE = [
+    [5, 0, 1, 0, 4, 2],
+    [0, 2, 4, 0, 0, 1],
+    [0, 1, 0, 4, 5, 0],
+    [4, 0, 5, 1, 0, 0],
+    [0, 4, 0, 6, 3, 0],
+    [6, 0, 3, 0, 1, 4]
+];
+const DAY18_PUZZLE = [
+    [0, 0, 5, 0, 2, 3],
+    [1, 3, 0, 4, 0, 0],
+    [6, 0, 3, 2, 5, 0],
+    [0, 5, 4, 3, 0, 0],
+    [0, 2, 0, 0, 4, 1],
+    [5, 0, 0, 6, 3, 2]
+];
+const DAY19_PUZZLE = [
+    [4, 5, 0, 2, 3, 0],
+    [3, 0, 6, 0, 0, 1],
+    [2, 0, 5, 0, 0, 3],
+    [0, 4, 0, 0, 2, 5],
+    [6, 0, 2, 5, 0, 1],
+    [0, 1, 4, 3, 0, 0]
+];
+const DAY20_PUZZLE = [
+    [0, 0, 0, 6, 0, 1],
+    [0, 0, 0, 0, 4, 0],
+    [0, 0, 3, 0, 0, 0],
+    [0, 4, 0, 0, 1, 0],
+    [3, 0, 4, 0, 0, 6],
+    [0, 0, 1, 0, 2, 3]
+];
+const DAY21_PUZZLE = [
+    [0, 0, 2, 0, 1, 0],
+    [0, 0, 0, 2, 0, 0],
+    [0, 0, 0, 0, 0, 0],
+    [2, 4, 6, 0, 0, 1],
+    [5, 0, 0, 0, 6, 0],
+    [0, 1, 0, 3, 0, 5]
+];
+const DAY22_PUZZLE = [
+    [0, 6, 0, 0, 2, 0],
+    [5, 0, 0, 6, 0, 0],
+    [0, 0, 0, 0, 0, 2],
+    [0, 2, 3, 0, 0, 0],
+    [1, 0, 4, 0, 0, 0],
+    [0, 3, 0, 4, 1, 0]
+];
+const DAY23_PUZZLE = [
+    [2, 0, 0, 0, 0, 6],
+    [4, 0, 0, 0, 3, 0],
+    [0, 0, 0, 0, 6, 0],
+    [6, 0, 0, 3, 0, 0],
+    [0, 0, 5, 0, 0, 2],
+    [0, 0, 0, 4, 0, 0]
+];
+const DAY24_PUZZLE = [
+    [0, 0, 0, 6, 0, 1],
+    [0, 0, 0, 0, 4, 0],
+    [0, 0, 3, 0, 0, 0],
+    [0, 4, 0, 0, 1, 0],
+    [3, 0, 4, 6, 0, 6],
+    [0, 4, 1, 0, 2, 3]
+];
+
 
 function openCanvas(day) {
     modal.classList.add('open');
-  
+
     if (day === "1") {
-        // Day 1: show the Sudoku instead of the picture
         canvas.style.display = 'none';
         sudokuWrap.style.display = 'block';
         runGame(DAY1_PUZZLE);
         return;
-      
+
         let dayone = readBoard(container, GRID);
         let result = checkBoard(dayone, GRID);
-        
+
         if (dayone === result) {
             modal.classList.remove('open');
-            box1.classList.add("open"); // or toggle if you prefer
+            box1.classList.add("open");
+        }
+    } else if (day === "2") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY2_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "3") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY3_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "4") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY4_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "5") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY5_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "6") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY6_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "7") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY7_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "8") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY8_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "9") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY9_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "10") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY10_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "11") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY11_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "12") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY12_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "13") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY13_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "14") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY14_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "15") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY15_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "16") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY16_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "17") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY17_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "18") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY18_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "19") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY19_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "20") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY20_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "21") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY21_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "22") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY22_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "23") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY23_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
+        }
+    }else if (day === "24") {
+        canvas.style.display = 'none';
+        sudokuWrap.style.display = 'block';
+        runGame(DAY24_PUZZLE);
+        return;
+
+        let dayone = readBoard(container, GRID);
+        let result = checkBoard(dayone, GRID);
+
+        if (dayone === result) {
+            modal.classList.remove('open');
+            box1.classList.add("open");
         }
     }
 
@@ -122,284 +582,10 @@ function closeCanvas() {
 }
 
 
-
-/*if (daytwo === "16") {
-    box2.classList.add("open"); // or toggle if you prefer
-}
-
-ans2.addEventListener("input", () => {
-    if (ans2.value === "16") {
-        box2.classList.add("open");
-        localStorage.setItem('daytwo', ans2.value);
-    };
-
-
-});
-if (daythree === "13") {
-    box3.classList.add("open"); // or toggle if you prefer
-}
-ans3.addEventListener("input", () => {
-
-
-    if (ans3.value === "13") {
-        box3.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('daythree', ans3.value);
-    }
-
-});
-if (dayfour === "6") {
-    box4.classList.add("open"); // or toggle if you prefer
-}
-ans4.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans4.value === "6") {
-        box4.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('dayfour', ans4.value);
-    }
-});
-if (dayfive === "20") {
-    box5.classList.add("open"); // or toggle if you prefer
-}
-ans5.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans5.value === "20") {
-        box5.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('dayfive', ans5.value);
-    }
-});
-if (daysix === "1") {
-    box6.classList.add("open"); // or toggle if you prefer
-}
-ans6.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans6.value === "1") {
-        box6.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('daysix', ans6.value);
-    }
-});
-if (dayseven === "26") {
-    box7.classList.add("open"); // or toggle if you prefer
-}
-ans7.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans7.value === "26") {
-        box7.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('dayseven', ans7.value);
-    }
-});
-if (dayeigth === "6") {
-    box8.classList.add("open"); // or toggle if you prefer
-}
-ans8.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans8.value === "6") {
-        box8.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('dayeigth', ans8.value);
-    }
-});
-if (daynine === "24") {
-    box9.classList.add("open"); // or toggle if you prefer
-}
-ans9.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans9.value === "24") {
-        box9.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('daynine', ans9.value);
-    }
-});
-if (dayten === "32") {
-    box10.classList.add("open"); // or toggle if you prefer
-}
-ans10.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans10.value === "32") {
-        box10.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('dayten', ans10.value);
-    }
-});
-if (dayeleven === "18") {
-    box11.classList.add("open"); // or toggle if you prefer
-}
-ans11.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans11.value === "18") {
-        box11.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('dayeleven', ans11.value);
-    }
-});
-if (daytwelve === "48") {
-    box12.classList.add("open"); // or toggle if you prefer
-}
-ans12.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans12.value === "48") {
-        box12.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('daytwelve', ans12.value);
-    }
-});
-if (daythirteen === "7") {
-    box13.classList.add("open"); // or toggle if you prefer
-}
-ans13.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans13.value === "7") {
-        box13.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('daythirteen', ans13.value);
-    }
-});
-if (dayfouteen === "32") {
-    box14.classList.add("open"); // or toggle if you prefer
-}
-ans14.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans14.value === "32") {
-        box14.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('dayfouteen', ans14.value);
-    }
-});
-if (dayfifteen === "72") {
-    box15.classList.add("open"); // or toggle if you prefer
-}
-ans15.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans15.value === "72") {
-        box15.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('dayfifteen', ans15.value);
-    }
-});
-if (daysixteen === "19") {
-    box16.classList.add("open"); // or toggle if you prefer
-}
-ans16.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans16.value === "19") {
-        box16.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('daysixteen', ans16.value);
-    }
-});
-if (dayseventeen === "6") {
-    box17.classList.add("open"); // or toggle if you prefer
-}
-ans17.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans17.value === "6") {
-        box17.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('dayseventeen', ans17.value);
-    }
-});
-if (dayeithteen === "23") {
-    box18.classList.add("open"); // or toggle if you prefer
-}
-ans18.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans18.value === "23") {
-        box18.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('dayeithteen', ans18.value);
-    }
-});
-if (dayninteen === "27") {
-    box19.classList.add("open"); // or toggle if you prefer
-}
-ans19.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans19.value === "27") {
-        box19.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('dayninteen', ans19.value);
-    }
-});
-if (daytwenty === "6") {
-    box20.classList.add("open"); // or toggle if you prefer
-}
-ans20.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans20.value === "6") {
-        box20.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('daytwenty', ans20.value);
-    }
-});
-if (daytwentyone === "18") {
-    box21.classList.add("open"); // or toggle if you prefer
-}
-ans21.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans21.value === "18") {
-        box21.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('daytwentyone', ans21.value);
-    }
-});
-if (daytwentytwo === "15") {
-    box22.classList.add("open"); // or toggle if you prefer
-}
-ans22.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans22.value === "15") {
-        box22.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('daytwentytwo', ans22.value);
-    }
-});
-if (daytwentythree === "20") {
-    box23.classList.add("open"); // or toggle if you prefer
-}
-ans23.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans23.value === "20") {
-        box23.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('daytwentythree', ans23.value);
-    }
-});
-if (daytwentyfour === "17") {
-    box24.classList.add("open"); // or toggle if you prefer
-}
-ans24.addEventListener("input", () => {
-    console.log(ans.value);
-
-    if (ans24.value === "17") {
-        box24.classList.add("open"); // or toggle if you prefer
-        localStorage.setItem('daytwentyfour', ans24.value);
-    }
-}); */
-
 const modal = document.getElementById('canvasModal');
 const canvas = document.getElementById('dayCanvas');
 const ctx = canvas.getContext('2d');
 
-/*function openCanvas(day) {
-    modal.classList.add('open');
-
-    // Load that day's picture and draw it on the canvas
-    const img = new Image();
-    img.onload = () => {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-
-        // Example: draw something extra on top
-        ctx.font = '48px sans-serif';
-        ctx.fillStyle = 'white';
-        ctx.fillText('Day ' + day, 30, 70);
-    };
-    img.src = `advent/Day_${day}.jpg`;
-}
-*/
 
 function closeCanvas() {
     modal.classList.remove('open');
@@ -522,9 +708,6 @@ function readBoard(container, cfg) {
     return board;
 }
 
-// Runs the game with the board you give it.
-// runGame(puzzle)            -> uses the default GRID
-// runGame(puzzle, myGrid)    -> uses a different grid shape
 function runGame(puzzle, cfg = GRID) {
     const container = document.getElementById("container");
     const message = document.getElementById("message");
@@ -534,29 +717,29 @@ function runGame(puzzle, cfg = GRID) {
         renderGrid(container, puzzle, puzzle, cfg);
     }
 
-   /* document.getElementById("solveButton").onclick = () => {
-        const solved = solveSudoku(puzzle, cfg);
-        console.table(solved);
-        renderGrid(container, solved, puzzle, cfg);
-    };*/
+    /* document.getElementById("solveButton").onclick = () => {
+         const solved = solveSudoku(puzzle, cfg);
+         console.table(solved);
+         renderGrid(container, solved, puzzle, cfg);
+     };*/
 
     document.getElementById("resetButton").onclick = reset;
 
     document.getElementById("checkButton").onclick = () => {
-    const entered = readBoard(container, cfg);
-    const result = checkBoard(entered, cfg);
+        const entered = readBoard(container, cfg);
+        const result = checkBoard(entered, cfg);
 
-    if (result === "correct") {
-        closeCanvas();               // Close the canvas/modal
-        box1.classList.add("open");   // Open door 1
-        localStorage.setItem("dayone", "1"); // Save progress
-    } 
-    else {
-        message.textContent =
-            result === "wrong" ? "Try again" :
-            "Fill in every cell first";
-    }
-};
+        if (result === "correct") {
+            closeCanvas();               // Close the canvas/modal
+            box1.classList.add("open");   // Open door 1
+            localStorage.setItem("dayone", "1"); // Save progress
+        }
+        else {
+            message.textContent =
+                result === "wrong" ? "Try again" :
+                    "Fill in every cell first";
+        }
+    };
     reset();
 }
 
