@@ -51,6 +51,12 @@ let daytwentyfour = localStorage.getItem('daytwentyfour')
 
 const sudokuWrap = document.getElementById('sudokuWrap');
 
+for (let d = 1; d <= 24; d++) {
+    if (localStorage.getItem("day" + d)) {
+        document.getElementById("doorBox" + d).classList.add("open");
+    }
+}
+
 const DAY1_PUZZLE = [
     [1, 0, 0, 0, 5, 0],
     [0, 5, 6, 0, 0, 3],
@@ -81,7 +87,7 @@ const DAY4_PUZZLE = [
     [0, 3, 0, 0, 0, 2],
     [6, 0, 0, 0, 5, 0],
     [0, 4, 1, 5, 0, 0],
-    [2, 0, 6, 0, 1, 2]
+    [2, 0, 6, 0, 0, 0]
 ];
 const DAY5_PUZZLE = [
     [0, 0, 4, 0, 0, 0],
@@ -169,7 +175,7 @@ const DAY15_PUZZLE = [
     [0, 0, 0, 5, 4, 6],
     [4, 0, 6, 3, 1, 0],
     [0, 2, 4, 0, 0, 3],
-    [5, 0, 1, 0, 2, 3]
+    [5, 0, 1, 0, 2, 0]
 ];
 const DAY16_PUZZLE = [
     [0, 0, 3, 0, 5, 0],
@@ -241,340 +247,29 @@ const DAY24_PUZZLE = [
     [0, 0, 3, 0, 0, 0],
     [0, 4, 0, 0, 1, 0],
     [3, 0, 4, 6, 0, 6],
-    [0, 4, 1, 0, 2, 3]
+    [0, 0, 1, 0, 2, 3]
 ];
 
+
+const PUZZLES = {
+    1: DAY1_PUZZLE,   2: DAY2_PUZZLE,   3: DAY3_PUZZLE,   4: DAY4_PUZZLE,
+    5: DAY5_PUZZLE,   6: DAY6_PUZZLE,   7: DAY7_PUZZLE,   8: DAY8_PUZZLE,
+    9: DAY9_PUZZLE,   10: DAY10_PUZZLE, 11: DAY11_PUZZLE, 12: DAY12_PUZZLE,
+    13: DAY13_PUZZLE, 14: DAY14_PUZZLE, 15: DAY15_PUZZLE, 16: DAY16_PUZZLE,
+    17: DAY17_PUZZLE, 18: DAY18_PUZZLE, 19: DAY19_PUZZLE, 20: DAY20_PUZZLE,
+    21: DAY21_PUZZLE, 22: DAY22_PUZZLE, 23: DAY23_PUZZLE, 24: DAY24_PUZZLE
+};
 
 function openCanvas(day) {
     modal.classList.add('open');
 
-    if (day === "1") {
+    if (PUZZLES[day]) {
         canvas.style.display = 'none';
         sudokuWrap.style.display = 'block';
-        runGame(DAY1_PUZZLE);
+        runGame(PUZZLES[day], day);
         return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    } else if (day === "2") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY2_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "3") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY3_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "4") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY4_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "5") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY5_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "6") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY6_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "7") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY7_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "8") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY8_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "9") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY9_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "10") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY10_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "11") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY11_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "12") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY12_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "13") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY13_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "14") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY14_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "15") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY15_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "16") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY16_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "17") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY17_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "18") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY18_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "19") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY19_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "20") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY20_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "21") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY21_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "22") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY22_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "23") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY23_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
-    }else if (day === "24") {
-        canvas.style.display = 'none';
-        sudokuWrap.style.display = 'block';
-        runGame(DAY24_PUZZLE);
-        return;
-
-        let dayone = readBoard(container, GRID);
-        let result = checkBoard(dayone, GRID);
-
-        if (dayone === result) {
-            modal.classList.remove('open');
-            box1.classList.add("open");
-        }
     }
 
-    // Other days: show the picture as before
-    sudokuWrap.style.display = 'none';
-    canvas.style.display = 'block';
-
-    const img = new Image();
-    img.onload = () => {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-        ctx.font = '48px sans-serif';
-        ctx.fillStyle = 'white';
-        ctx.fillText('Day ' + day, 30, 70);
-    };
-    img.src = `advent/Day_${day}.jpg`;
 }
 
 function closeCanvas() {
@@ -708,7 +403,7 @@ function readBoard(container, cfg) {
     return board;
 }
 
-function runGame(puzzle, cfg = GRID) {
+function runGame(puzzle, day, cfg = GRID) {
     const container = document.getElementById("container");
     const message = document.getElementById("message");
 
@@ -717,7 +412,7 @@ function runGame(puzzle, cfg = GRID) {
         renderGrid(container, puzzle, puzzle, cfg);
     }
 
-    /* document.getElementById("solveButton").onclick = () => {
+    /*document.getElementById("solveButton").onclick = () => {
          const solved = solveSudoku(puzzle, cfg);
          console.table(solved);
          renderGrid(container, solved, puzzle, cfg);
@@ -730,14 +425,12 @@ function runGame(puzzle, cfg = GRID) {
         const result = checkBoard(entered, cfg);
 
         if (result === "correct") {
-            closeCanvas();               // Close the canvas/modal
-            box1.classList.add("open");   // Open door 1
-            localStorage.setItem("dayone", "1"); // Save progress
-        }
-        else {
+            closeCanvas();
+            document.getElementById("doorBox" + day).classList.add("open");
+            localStorage.setItem("day" + day, "1");
+        } else {
             message.textContent =
-                result === "wrong" ? "Try again" :
-                    "Fill in every cell first";
+                result === "wrong" ? "Try again" : "Fill in every cell first";
         }
     };
     reset();
