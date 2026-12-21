@@ -206,7 +206,7 @@ const DAY19_PUZZLE = [
     [3, 0, 6, 0, 0, 1],
     [2, 0, 5, 0, 0, 3],
     [0, 4, 0, 0, 2, 5],
-    [6, 0, 2, 5, 0, 1],
+    [6, 0, 2, 5, 0, 4],
     [0, 1, 4, 3, 0, 0]
 ];
 const DAY20_PUZZLE = [
@@ -246,7 +246,7 @@ const DAY24_PUZZLE = [
     [0, 0, 0, 0, 4, 0],
     [0, 0, 3, 0, 0, 0],
     [0, 4, 0, 0, 1, 0],
-    [3, 0, 4, 6, 0, 6],
+    [3, 0, 4, 0, 0, 6],
     [0, 0, 1, 0, 2, 3]
 ];
 
@@ -412,7 +412,7 @@ function runGame(puzzle, day, cfg = GRID) {
         renderGrid(container, puzzle, puzzle, cfg);
     }
 
-    /*document.getElementById("solveButton").onclick = () => {
+    /* document.getElementById("solveButton").onclick = () => {
          const solved = solveSudoku(puzzle, cfg);
          console.table(solved);
          renderGrid(container, solved, puzzle, cfg);
