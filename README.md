@@ -1,10 +1,10 @@
-# Advent Calendar – A Personal Math & Illustration Project
+# Advent Calendar – A Personal Sudoku & Illustration Project
 
 ## Overview
 
 This project is a digital advent calendar I created as a personal gift for my mom. This is the second version and will be updated. 
 
-Each day presents a small math challenge that must be solved to unlock a hidden illustration.
+Each day presents a small sudoku puzzle that must be solved to unlock a hidden illustration.
 
 Behind every “door” is a custom drawing connected to our family—making the experience both playful and meaningful.
 
@@ -12,7 +12,7 @@ Behind every “door” is a custom drawing connected to our family—making the
 
 The idea combines problem-solving with storytelling:
 
-* Each day = one math puzzle
+* Each day = one sudoku puzzle
 * Solving the puzzle unlocks a unique illustration
 * Every illustration reflects shared memories, inside jokes, or family moments
 
@@ -20,8 +20,9 @@ The idea combines problem-solving with storytelling:
 ## Features
 
 * 24 interactive “doors,” one for each day leading up to Christmas
-* Math-based puzzles of varying difficulty
+* sudoku-based puzzles of varying difficulty
 * Unlock mechanic that rewards correct answers
+* Check and rest buttons
 * Hand-made illustrations tied to family life
 * Simple, playful interface focused on exploration
 
@@ -37,14 +38,12 @@ The project focuses on:
 
 This was a free-time project driven by:
 
-* A desire to create something personal and thoughtful
-* Exploring how interaction can enhance emotional experiences
-* Experimenting with combining logic (math) and creativity (illustration)
+* A desire to evolve the previous advent calander and bringing new challanges 
 
 ## Live Version
 
 You can explore the advent calendar here:
-https://www.stinekvist.no/advent/
+https://www.stinekvist.no/advent2026/
 
 ## Author
 
